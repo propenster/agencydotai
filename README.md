@@ -16,12 +16,12 @@
     <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT">
   </a>
 
-<a href="https://pypistats.org">
-  <img src="https://shields.io" alt="PyPI Downloads">
-</a>
+  <a href="https://pypistats.org/packages/agencydotai">
+    <img src="https://img.shields.io/pypi/dm/agencydotai" alt="PyPI Downloads">
+  </a>
   
-  <a href="https://pepy.tech">
-    <img src="https://pepy.tech" alt="Downloads" />
+  <a href="https://pepy.tech/projects/agencydotai">
+    <img src="https://static.pepy.tech/badge/agencydotai" alt="Total Downloads">
   </a>
 
 </p>
