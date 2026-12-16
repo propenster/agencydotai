@@ -15,6 +15,11 @@
   <a href="https://opensource.org/licenses/MIT">
     <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT">
   </a>
+  
+  <a href="https://pepy.tech">
+    <img src="https://pepy.tech" alt="Downloads" />
+  </a>
+
 </p>
 
 ### Fast, Asynchronous, and Decoupled Multi-Agent AI Orchestration
